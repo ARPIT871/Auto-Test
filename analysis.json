@@ -1,0 +1,24 @@
+{
+  "pages": [
+    {
+      "url": "https://example.com",
+      "title": "Example Domain",
+      "elements": [],
+      "forms": [],
+      "links": [
+        {
+          "id": "link_85b389b0",
+          "href": "https://iana.org/domains/example",
+          "text": "Learn more",
+          "selector": "a:has-text(\"Learn more\")",
+          "isExternal": true
+        }
+      ],
+      "screenshot": "autotest-results\\screenshots\\page_0_full_1770739237953.png",
+      "timestamp": "2026-02-10T16:00:38.059Z"
+    }
+  ],
+  "totalElements": 0,
+  "totalPages": 1,
+  "duration": 2288
+}

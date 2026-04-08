@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.js.map
+
+# Test artifacts
+autotest-results/
+test-flows/screenshots/
+test-flows/*.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+*.tsbuildinfo

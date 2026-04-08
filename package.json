@@ -1,0 +1,52 @@
+{
+  "name": "@anthropic/autotest",
+  "version": "1.0.0",
+  "description": "AI-powered web application testing tool - automatically discover, generate, and execute tests",
+  "main": "dist/index.js",
+  "bin": {
+    "autotest": "./dist/index.js",
+    "autotest-mcp": "./dist/mcp-server.js",
+    "autotest-setup": "./dist/setup.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "tsx src/index.ts",
+    "mcp": "tsx src/mcp-server.ts",
+    "mcp:build": "tsc && node dist/mcp-server.js",
+    "setup": "tsx src/setup.ts",
+    "postinstall": "echo '\\n✅ Run: npx autotest-setup to configure\\n'"
+  },
+  "keywords": [
+    "testing",
+    "automation",
+    "ai",
+    "playwright",
+    "web-testing",
+    "mcp",
+    "claude"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@google/generative-ai": "^0.21.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "openai": "^4.70.0",
+    "playwright": "^1.48.0",
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.0",
+    "handlebars": "^4.7.8",
+    "cli-table3": "^0.6.5",
+    "conf": "^13.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
+  }
+}
